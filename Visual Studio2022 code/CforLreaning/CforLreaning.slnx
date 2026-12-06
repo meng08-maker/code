@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CforLreaning/CforLreaning.vcxproj" />
+  <Project Path="CforLreaning/CforLreaning.vcxproj" Id="38e0c21f-e850-443b-ab05-8dedf06325fe" />
 </Solution>
