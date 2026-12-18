@@ -1,0 +1,19 @@
+# Visual Studio 的缓存目录
+.vs/
+
+# 编译输出
+x64/
+x86/
+Win32/
+Debug/
+Release/
+
+# Visual Studio 的个人配置
+*.user
+*.suo
+
+# 程序运行时生成的用户数据
+data/
+
+# 单元测试可能遗留在当前目录的临时文件
+login_test_users.txt
